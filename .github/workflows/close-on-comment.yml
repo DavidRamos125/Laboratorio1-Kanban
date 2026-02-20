@@ -6,7 +6,7 @@ on:
 
 jobs:
   close-issue:
-    if: contains(github.event.comment.body, '/close') && github.event.issue.state == 'open'
+    if: contains(github.event.comment.body, '/close')
     runs-on: ubuntu-latest
 
     steps:
